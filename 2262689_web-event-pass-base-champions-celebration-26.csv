@@ -1,0 +1,31 @@
+code,country,item_price,item_currency,item_price_usd
+VN,Vietnam,45000.0,VND,1.72
+KZ,Kazakhstan,1000.0,KZT,2.19
+MX,Mexico,45.0,MXN,2.3
+PH,Philippines,149.0,PHP,2.33
+MY,Malaysia,9.9,MYR,2.38
+PE,Peru,9.9,PEN,2.84
+ZA,South Africa,49.99,ZAR,2.87
+TH,Thailand,99.0,THB,2.91
+KR,"Korea, Republic of",5500.0,KRW,4.14
+TW,Taiwan,150.0,TWD,4.55
+MA,Morocco,48.99,MAD,4.86
+NZ,New Zealand,8.99,NZD,4.87
+QA,Qatar,17.99,QAR,4.93
+US,United States of America,4.99,USD,4.99
+RO,Romania,24.99,RON,5.08
+SG,Singapore,6.98,SGD,5.39
+PT,Portugal,5.49,EUR,5.95
+NL,Netherlands,5.49,EUR,5.95
+NE,Niger,5.49,EUR,5.95
+LT,Lithuania,5.49,EUR,5.95
+LU,Luxembourg,5.49,EUR,5.95
+LV,Latvia,5.49,EUR,5.95
+ME,Montenegro,5.49,EUR,5.95
+MT,Malta,5.49,EUR,5.95
+RS,Serbia,5.49,EUR,5.95
+SK,Slovakia,5.49,EUR,5.95
+SI,Slovenia,5.49,EUR,5.95
+NO,Norway,59.0,NOK,5.98
+PL,Poland,24.99,PLN,6.13
+SE,Sweden,65.0,SEK,6.28

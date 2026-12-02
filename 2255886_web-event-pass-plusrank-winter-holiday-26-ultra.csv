@@ -20,41 +20,45 @@ HK,Hong Kong,68.0,HKD,8.68
 TW,Taiwan,290.0,TWD,8.79
 MA,Morocco,89.99,MAD,8.92
 JO,Jordan,6.35,JOD,8.96
+AE,United Arab Emirates,32.99,AED,8.98
 BG,Bulgaria,8.99,USD,8.99
 US,United States of America,8.99,USD,8.99
 QA,Qatar,32.99,QAR,9.04
 RO,Romania,44.99,RON,9.14
+AU,Australia,13.99,AUD,9.27
 IL,Israel,31.9,ILS,9.76
 SG,Singapore,12.98,SGD,10.02
 CZ,Czech Republic,229.0,CZK,10.21
 CH,Switzerland,9.0,CHF,10.58
-BE,Belgium,9.99,EUR,10.83
-BF,Burkina Faso,9.99,EUR,10.83
 BJ,Benin,9.99,EUR,10.83
-PT,Portugal,9.99,EUR,10.83
 NL,Netherlands,9.99,EUR,10.83
 NE,Niger,9.99,EUR,10.83
-IS,Iceland,9.99,EUR,10.83
+ME,Montenegro,9.99,EUR,10.83
+IE,Ireland,9.99,EUR,10.83
+GR,Greece,9.99,EUR,10.83
+GA,Gabon,9.99,EUR,10.83
 HR,Croatia,9.99,EUR,10.83
 GW,Guinea-Bissau,9.99,EUR,10.83
-IE,Ireland,9.99,EUR,10.83
-IT,Italy,9.99,EUR,10.83
 FR,France,9.99,EUR,10.83
-GR,Greece,9.99,EUR,10.83
+FI,Finland,9.99,EUR,10.83
+ES,Spain,9.99,EUR,10.83
+EE,Estonia,9.99,EUR,10.83
+AT,Austria,9.99,EUR,10.83
+BF,Burkina Faso,9.99,EUR,10.83
 CY,Cyprus,9.99,EUR,10.83
 DE,Germany,9.99,EUR,10.83
-EE,Estonia,9.99,EUR,10.83
-ES,Spain,9.99,EUR,10.83
-FI,Finland,9.99,EUR,10.83
-GA,Gabon,9.99,EUR,10.83
+IS,Iceland,9.99,EUR,10.83
 RS,Serbia,9.99,EUR,10.83
-SK,Slovakia,9.99,EUR,10.83
-SI,Slovenia,9.99,EUR,10.83
+PT,Portugal,9.99,EUR,10.83
+MT,Malta,9.99,EUR,10.83
+LV,Latvia,9.99,EUR,10.83
+IT,Italy,9.99,EUR,10.83
 LT,Lithuania,9.99,EUR,10.83
 LU,Luxembourg,9.99,EUR,10.83
-LV,Latvia,9.99,EUR,10.83
-ME,Montenegro,9.99,EUR,10.83
-MT,Malta,9.99,EUR,10.83
+SK,Slovakia,9.99,EUR,10.83
+SI,Slovenia,9.99,EUR,10.83
+BE,Belgium,9.99,EUR,10.83
+BA,Bosnia and Herzegovina,9.99,EUR,10.83
 PL,Poland,44.99,PLN,11.03
 NO,Norway,109.0,NOK,11.05
 SE,Sweden,119.0,SEK,11.5
