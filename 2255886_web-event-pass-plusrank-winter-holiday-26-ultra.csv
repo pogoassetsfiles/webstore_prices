@@ -1,0 +1,63 @@
+code,country,item_price,item_currency,item_price_usd
+ID,Indonesia,45000.0,IDR,2.44
+IN,India,259.0,INR,2.79
+BR,Brazil,16.9,BRL,3.02
+VN,Vietnam,82000.0,VND,3.13
+KZ,Kazakhstan,1800.0,KZT,3.95
+PH,Philippines,265.0,PHP,4.14
+MY,Malaysia,17.5,MYR,4.2
+MX,Mexico,84.0,MXN,4.29
+CL,Chile,4490.0,CLP,4.38
+PE,Peru,16.9,PEN,4.84
+CO,Colombia,17000.0,COP,4.92
+TH,Thailand,175.0,THB,5.14
+ZA,South Africa,89.99,ZAR,5.17
+KR,"Korea, Republic of",10000.0,KRW,7.53
+JP,Japan,1260.0,JPY,7.81
+NZ,New Zealand,14.99,NZD,8.12
+CA,Canada,11.99,CAD,8.41
+HK,Hong Kong,68.0,HKD,8.68
+TW,Taiwan,290.0,TWD,8.79
+MA,Morocco,89.99,MAD,8.92
+JO,Jordan,6.35,JOD,8.96
+BG,Bulgaria,8.99,USD,8.99
+US,United States of America,8.99,USD,8.99
+QA,Qatar,32.99,QAR,9.04
+RO,Romania,44.99,RON,9.14
+IL,Israel,31.9,ILS,9.76
+SG,Singapore,12.98,SGD,10.02
+CZ,Czech Republic,229.0,CZK,10.21
+CH,Switzerland,9.0,CHF,10.58
+BE,Belgium,9.99,EUR,10.83
+BF,Burkina Faso,9.99,EUR,10.83
+BJ,Benin,9.99,EUR,10.83
+PT,Portugal,9.99,EUR,10.83
+NL,Netherlands,9.99,EUR,10.83
+NE,Niger,9.99,EUR,10.83
+IS,Iceland,9.99,EUR,10.83
+HR,Croatia,9.99,EUR,10.83
+GW,Guinea-Bissau,9.99,EUR,10.83
+IE,Ireland,9.99,EUR,10.83
+IT,Italy,9.99,EUR,10.83
+FR,France,9.99,EUR,10.83
+GR,Greece,9.99,EUR,10.83
+CY,Cyprus,9.99,EUR,10.83
+DE,Germany,9.99,EUR,10.83
+EE,Estonia,9.99,EUR,10.83
+ES,Spain,9.99,EUR,10.83
+FI,Finland,9.99,EUR,10.83
+GA,Gabon,9.99,EUR,10.83
+RS,Serbia,9.99,EUR,10.83
+SK,Slovakia,9.99,EUR,10.83
+SI,Slovenia,9.99,EUR,10.83
+LT,Lithuania,9.99,EUR,10.83
+LU,Luxembourg,9.99,EUR,10.83
+LV,Latvia,9.99,EUR,10.83
+ME,Montenegro,9.99,EUR,10.83
+MT,Malta,9.99,EUR,10.83
+PL,Poland,44.99,PLN,11.03
+NO,Norway,109.0,NOK,11.05
+SE,Sweden,119.0,SEK,11.5
+GB,United Kingdom,8.99,GBP,11.7
+DK,Denmark,84.0,DKK,12.19
+HU,Hungary,4490.0,HUF,13.2
